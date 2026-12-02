@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi, I'm Sonu Kumar!
 
-<!--
-**kaptaansonu/kaptaansonu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- B.Tech CSE (Cyber Security) Student
+- K.R. Mangalam University, Gurugram
+- Batch: 2026–2030
+- Currently learning Python, Linux and Git
+- Interested in Cybersecurity and Ethical Hacking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python (Beginner) |
+| Tools | Git, GitHub, VS Code |
+| Database | Supabase, PostgreSQL |
+| GUI Development | Tkinter |
+| Currently Learning | Linux, Bash, Networking |
+| Concepts | REST APIs, Authentication, Markdown |
+
+## Featured Projects
+
+### FinTrack - Personal Expense Tracker
+
+A personal finance management application developed
+using Python, Tkinter and Supabase.
+
+Features:
+- User authentication
+- Expense management
+- Custom categories
+- Monthly and yearly expense tracking
+- Cloud database storage
+
+[View Project](https://github.com/kaptaansonu/FinTrack)
+
+## Currently Working On
+
+- CSE103 Lab Portfolio
+- Cybersecurity fundamentals
+- Python programming
+- Developer portfolio website
+
+## Career Goals
+
+- Become a Cybersecurity Professional
+- Develop practical security skills
+- Build real-world technical projects
+- Secure a cybersecurity internship
+
+## Connect With Me
+
+- [GitHub](https://github.com/kaptaansonu)
